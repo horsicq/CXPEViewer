@@ -68,4 +68,5 @@ The tests in `private_tests` use real Windows files (`notepad.exe`, both `kernel
 independent reader, run every console option, open damaged copies, and walk
 every page in the GUI and TUI.
 
-License: MIT.
+
+See [MIT License](LICENSE).
