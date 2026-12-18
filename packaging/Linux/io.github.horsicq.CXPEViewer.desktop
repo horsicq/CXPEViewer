@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=CXPEViewer
+GenericName=Binary Viewer
+Comment=PE (Windows executable) viewer: console, terminal and native GUI
+Exec=cxpeviewer-gui %f
+Icon=cxpeviewer
+Terminal=false
+Categories=Development;Utility;
+StartupWMClass=CXPEViewer
